@@ -1,0 +1,65 @@
+h1 {
+    font-family: 'Pacifico';
+    font-size: 65px;
+    letter-spacing: 8px;
+    text-align: center;
+    text-transform: uppercase;
+    background-image: linear-gradient(to right, blue, purple);
+    background-clip: text;
+    color: transparent;
+}
+span {
+    font-weight: bold;
+    color: gold;
+    text-shadow: 10px;
+}
+#about p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+}
+#about h2 {
+    text-align: center;
+    border-bottom: 1px solid white;
+}
+#lineup h2 {
+    font-size: 2.5em;
+    text-align: center;
+    border-bottom: 1px solid white;
+}
+#lineup ul {
+    font-size: 1.1rem;
+    line-height: 2;
+}
+#tickets {
+    background-color: rgba(black 0.2);
+    padding: 8px;
+    border-radius: 10px;
+    line-height: 2;
+}
+button {
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: #00008B;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+button:hover {
+    background-color: purple;
+    color: gold;
+}
+h4 {
+    font-family: 'Press Start 2P';
+    font-size: 28px;
+    letter-spacing: 18px;
+    text-align: center;
+    text-decoration: underline;
+    color: white;
+}
+html {
+    background-image: url("feestival.jpeg");
+    background-size: cover;
+    background-position: center;
+}
